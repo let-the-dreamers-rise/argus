@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/argus/static/js/main.1d72346d.js",
+    "index.html": "/argus/index.html",
+    "main.1d72346d.js.map": "/argus/static/js/main.1d72346d.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.1d72346d.js"
+  ]
+}
